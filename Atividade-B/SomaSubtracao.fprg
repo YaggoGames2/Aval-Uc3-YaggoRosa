@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="SomaSubtracao"/>
+        <attribute name="authors" value="yaggo.rasilva"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-03 05:20:50 "/>
+        <attribute name="created" value="eWFnZ28ucmFzaWx2YTtTQU4wNzE3NDY0VzExLTE7MjAyNS0wOS0wMzsiMDM6MDg6NDEgIjszMzk3"/>
+        <attribute name="edited" value="eWFnZ28ucmFzaWx2YTtTQU4wNzE3NDY0VzExLTE7MjAyNS0wOS0wMzsiMDM6MjE6MDkgIjsxO2xlYW5kcm8uY2Nhc3Nhbm87U0FOMDY3NDQyMFcxMS0xOzIwMjUtMDQtMzA7IjA1OjAzOjAxICI7Rmxvd2dvcml0aG0gMS5mcHJnOzkwMjQ="/>
+        <attribute name="edited" value="eWFnZ28ucmFzaWx2YTtTQU4wNzE3NDY0VzExLTE7MjAyNS0wOS0wMzsiMDU6MjA6NTAgIjsxOzM1MDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero, contador, resultado" type="Integer" array="False" size=""/>
+            <declare name="opcaoSomaSub" type="Integer" array="False" size=""/>
+            <assign variable="contador" expression="0"/>
+            <output expression="&quot;Digite o n&#250;mero que deseja somar ou subtrair:&quot;" newline="True"/>
+            <input variable="numero"/>
+            <output expression="&quot;Digite 1 para Subtra&#231;&#227;o ou digite 2 para Soma&quot;" newline="True"/>
+            <input variable="opcaoSomaSub"/>
+            <for variable="contador" start="0" end="10" direction="inc" step="1">
+                <if expression="opcaoSomaSub =2">
+                    <then>
+                        <assign variable="resultado" expression="numero + contador"/>
+                        <output expression="numero &amp; &quot; + &quot; &amp; contador &amp; &quot; = &quot; &amp; resultado" newline="True"/>
+                    </then>
+                    <else>
+                        <assign variable="resultado" expression="numero - contador"/>
+                        <output expression="numero &amp; &quot; - &quot; &amp; contador &amp; &quot; = &quot; &amp; resultado" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

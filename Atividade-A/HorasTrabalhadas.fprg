@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="HorasTrabalhadas"/>
+        <attribute name="authors" value="yaggo.rasilva"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-03 03:05:42 "/>
+        <attribute name="created" value="eWFnZ28ucmFzaWx2YTtTQU4wNzE3NDY0VzExLTE7MjAyNS0wOS0wMzsiMDE6NDc6NDUgIjszNDAy"/>
+        <attribute name="edited" value="eWFnZ28ucmFzaWx2YTtTQU4wNzE3NDY0VzExLTE7MjAyNS0wOS0wMzsiMDM6MDU6NDIgIjsxOzM1MDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="valorHoraTrabalhada, numeroHorasMes, resultado, salarioFinal" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o valor da hora trabalhada:&quot;" newline="True"/>
+            <input variable="valorHoraTrabalhada"/>
+            <output expression="&quot;Digite o n&#250;mero de horas trabalhadas no m&#234;s:&quot;" newline="True"/>
+            <input variable="numeroHorasMes"/>
+            <assign variable="resultado" expression="valorHoraTrabalhada*numeroHorasMes"/>
+            <if expression="resultado&lt;2000">
+                <then>
+                    <output expression="&quot; O seu sal&#225;rio ser&#225;: R$&quot; &amp; resultado" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="SalarioFinal" expression="resultado*0.05"/>
+                    <output expression="&quot; O seu sal&#225;rio ser&#225;: R$&quot; &amp; SalarioFinal" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
